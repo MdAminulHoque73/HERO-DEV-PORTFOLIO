@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  box-sizing: border-box;
+  
+}
+
+body {
+  background-color: #FFFEFA;
+}
+
+/* common class */
+.btn{
+  background-color: blueviolet;
+  padding: 20px 16px;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  box-shadow: 0 11px 31px 0 #8c8c8c;
+  cursor: pointer;
+}
+
+.btn-white {
+  background-color: white;
+  color: black;
+  border:2px solid blueviolet;
+}
+
+.hero-btn{
+  
+  display: flex;
+  gap: 10px;
+}
+
+.container{
+  width: 87.5%;
+  margin: 0 auto;
+}
+
+.heading{
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.heading h4{
+  font-size: 22px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #6a1ada;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.heading h2{
+  font-size: 44px;
+}
+
+.card-box{
+ display: flex; 
+ justify-content: space-between;
+ gap: 30px;
+ margin-bottom: 30px;
+}
+
+.card{
+  background-color: white;
+  /* border: 1px solid red; */
+  padding: 40px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 4px 4px #00000025;
+  border-radius: 16px;
+
+}
+
+.card *{
+  margin-bottom: 20px;
+  
+}
+
+.card h3{
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.card p{
+  font-size: 16px;
+  color: #0d1321;
+}
+
+.card a{
+  color: black;
+  font-weight: bold;
+}
+
+.project-card{
+  padding: 48px;
+  background-color: #FFFEFA;
+  border: 1px solid #872bff;
+  border-radius: 20px ;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.project-img img{
+ width: 400px;
+ border-radius: 20px;
+}
+
+.project-content h3{
+  font-size: 30px;
+}
+
+.project-content p{
+  color: #0e0e0e70;
+}
+
+.project-content *{
+  margin-bottom: 20px;
+}
+
+/* common class end */
+
+#hero {
+  margin-bottom: 100px;
+  padding-top: 20px;
+  background-image: url(images/Hero-bg.png);
+  background-size: 500px;
+
+}
+
+#hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 87.5%;
+  /* margin-left: auto;
+  margin-right: auto; */
+  margin: 0 auto;
+  padding-right: 20px;
+
+}
+
+#hero-content{
+  padding-bottom: 48px;
+}
+
+#hero-content h1{
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+#hero-content h1 span{
+  color: blueviolet;
+}
+
+#hero-content p{
+  font-size: 16px;
+  color: #8a8a8a;
+  font-weight: 500;
+  line-height: 25px;
+  margin-bottom: 30px;
+}
+
+#hero-image img {
+  width: 500px;
+  vertical-align: middle;
+}
+
+#skill{
+  margin-bottom: 150px;
+}
+
+#projects{
+  margin-bottom: ;
+}
+
+
+
