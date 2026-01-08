@@ -21,6 +21,13 @@ body {
   font-weight: bold;
   box-shadow: 0 11px 31px 0 #8c8c8c;
   cursor: pointer;
+  transition: all .5s;
+}
+
+.btn:hover{
+  background-color: white;
+  color: black;
+  border:2px solid blueviolet;
 }
 
 .btn-white {
@@ -124,6 +131,13 @@ body {
   margin-bottom: 20px;
 }
 
+.brands {
+  padding: 40px;
+  background-color: white;
+  box-shadow: 0 4px 4px #00000025;
+  border-radius: 16px; 
+}
+
 /* common class end */
 
 #hero {
@@ -173,13 +187,51 @@ body {
   vertical-align: middle;
 }
 
-#skill{
+#skill, #projects, #experience {
   margin-bottom: 150px;
 }
 
-#projects{
-  margin-bottom: ;
+.company-card{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
 }
+
+.btn-container{
+  text-align: center;
+  padding: 60px 0
+}
+
+.cr{
+  display: flex;
+  justify-content: space-around;
+}
+
+.text {
+  font-size: 16px;
+  color: #5B5757;
+}
+
+.social{
+  /* margin-left: 32px; */
+  display: flex;
+  gap: 30px;
+}
+
+footer {
+  margin: 0 90px;
+  padding: 15px;
+}
+
+.footer-hr {
+  width: 87.5%;
+  margin: 0 auto;      /* center */
+  border: none;
+  border-top: 1px solid #872BFF;
+}
+
+
 
 
 
